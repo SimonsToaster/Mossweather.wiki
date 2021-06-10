@@ -30,8 +30,8 @@ Sensors used:
 
 As logging hardware "Adafruit Assembled Data Logging shield for Arduino" is used. It interfaces well with arduino and holds an SD card and a real time clock, both needed for logging.
 
-##Precipitation measurement
+## Precipitation measurement
 Precipitation measurement will use a tipping bucket method. Tipping of the bucket will accentuate a Hall-transistor acting on a counter IC. Every hour the counter is read and the precipitation calculated.
 
-##Wind measurement
+## Wind measurement
 Since a continuous measurement of wind velocity is not possible while meeting endurance specification an anemometer will be used in a similar arrangement to the precipitation measurement. This allows only a very grainy measurement, but the parameter is not that important to mosses. 
