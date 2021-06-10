@@ -17,10 +17,10 @@ Not all specifications can be met at the same time. Biggest trade off is between
 
 Reliability also poses problems. At exposed sites temperature can drop down to -50°C, but most electronics are only rated to -40°C. Also battery capacity and precision of measurements suffers at low temperatures. Snow poses another problem, its contribution to precipitation cannot be measured. 
 
-##Wontfix
+## Wontfix
+The project does not include any remote control technology. While this would be very interesting as data could be collected immediately and malfunctions detected and fixed quickly, RC hardware like cellular modules are expensive, power hungry and it is not sure that phone reception even exists at the site.
 
-
-#Hardware considerations
+# Hardware considerations
 Core component of the project is an Arduino Mega 2560. Pros are ease of use due to many available software libraries and optimized hardware, keeping electrical engineering and coding a surmountable challenge. Con is a high energy consumption of around 15 mA even in a powered down state. 
 
 Sensors used:
